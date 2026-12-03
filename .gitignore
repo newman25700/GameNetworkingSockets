@@ -80,3 +80,9 @@ src/external/protobuf-3.15.3/**/*.sh
 
 # Partner branch puts extra 'modules' into this folder.  We don't do any of that.
 /modules
+
+# macOS
+.DS_Store
+__MACOSX
+
+.gitignore
